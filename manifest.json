@@ -1,0 +1,207 @@
+{
+  "status": "experimental publication subset",
+  "formal_week2_runs": 0,
+  "cases": [
+    {
+      "task_id": "P1",
+      "historical_status": "FROZEN in Week 1",
+      "repo": "pydantic/pydantic-settings",
+      "source": {
+        "ref": "v2.12.0",
+        "commit": "584983d253a0fac4dfb294d1e6f9ef188add468b",
+        "tree": "9a7d05f100871b44996beee6908048902b27c441",
+        "worktree": "work/p1/source-baseline",
+        "clean": true
+      },
+      "baseline_dependencies": {
+        "pydantic-settings": "2.12.0",
+        "pydantic": "2.12.5",
+        "pydantic-core": "2.41.5",
+        "python-dotenv": "1.2.3",
+        "typing-inspection": "0.4.2",
+        "typing-extensions": "4.15.0",
+        "annotated-types": "0.7.0",
+        "pytest": "9.1.1",
+        "iniconfig": "2.1.0",
+        "packaging": "25.0",
+        "pluggy": "1.6.0",
+        "pygments": "2.20.0",
+        "colorama": "0.4.6"
+      },
+      "baseline_passed": 2,
+      "mutation": {
+        "class": "published dependency regression affecting config parsing",
+        "definition": "Upgrade only installed pydantic-settings 2.12.0 to 2.13.0; model, env input, evaluator, Pydantic and every other distribution unchanged"
+      },
+      "expected_failure": {
+        "exception": "AttributeError",
+        "message": "type object 'str' has no attribute 'annotation'",
+        "failing_node": "test_issue785.py::test_nested_env_public_issue785",
+        "source_location": "pydantic_settings/sources/base.py:157",
+        "caller_location": "pydantic_settings/sources/providers/env.py:257",
+        "control_node": "test_issue785.py::test_json_env_control"
+      },
+      "historical_reproduction_processes": 3,
+      "historical_rollback_passed": 2
+    },
+    {
+      "task_id": "S1",
+      "historical_status": "FROZEN in Week 1",
+      "repo": "Kludex/starlette",
+      "source": {
+        "ref": "0.36.3",
+        "commit": "be4f3e110ed1172ec9cb47a6209bd899a0d3a604",
+        "tree": "53148555b2895bf3d7400b156b189135c55c0a26"
+      },
+      "baseline_dependencies": {
+        "httpx": "0.26.0",
+        "anyio": "4.3.0",
+        "python-multipart": "0.0.9"
+      },
+      "baseline_passed": 39,
+      "mutation": {
+        "class": "dependency API removal",
+        "definition": "Upgrade only httpx from 0.26.0 to 0.28.0 in the isolated environment"
+      },
+      "expected_failure": {
+        "exception": "TypeError",
+        "message": "Client.__init__() got an unexpected keyword argument 'app'",
+        "source_location": "starlette/testclient.py:429"
+      },
+      "historical_reproduction_processes": 3,
+      "historical_rollback_passed": 39
+    },
+    {
+      "task_id": "B2-T1",
+      "repo": "https://github.com/fastapi/typer",
+      "source_commit": "38d1873c80571fb07b5597a7a443086085bdbc27",
+      "source_tag": "0.15.3",
+      "freeze_status": "FROZEN",
+      "status": "VALIDATED",
+      "failure_class": "CLI help rendering protocol/signature drift",
+      "baseline_dependency_versions": {
+        "click": "8.1.8",
+        "colorama": "0.4.6",
+        "iniconfig": "2.1.0",
+        "markdown-it-py": "3.0.0",
+        "mdurl": "0.1.2",
+        "packaging": "25.0",
+        "pluggy": "1.5.0",
+        "pygments": "2.19.2",
+        "pytest": "8.3.5",
+        "rich": "13.9.4",
+        "shellingham": "1.5.4",
+        "typer": "0.15.3",
+        "typing-extensions": "4.15.0"
+      },
+      "failure_dependency_versions": {
+        "click": "8.2.0",
+        "colorama": "0.4.6",
+        "iniconfig": "2.1.0",
+        "markdown-it-py": "3.0.0",
+        "mdurl": "0.1.2",
+        "packaging": "25.0",
+        "pluggy": "1.5.0",
+        "pygments": "2.19.2",
+        "pytest": "8.3.5",
+        "rich": "13.9.4",
+        "shellingham": "1.5.4",
+        "typer": "0.15.3",
+        "typing-extensions": "4.15.0"
+      },
+      "expected_exception": "TypeError: Parameter.make_metavar() missing 1 required positional argument: 'ctx'",
+      "real_world_evidence": [
+        "https://github.com/fastapi/typer/discussions/1215",
+        "https://github.com/fastapi/typer/releases/tag/0.15.4"
+      ]
+    },
+    {
+      "task_id": "B2-F1",
+      "repo": "https://github.com/pallets/flask",
+      "source_commit": "a1c478bc93d3dc018a6e7a1ba3cf5409553c9df3",
+      "source_tag": "2.2.2",
+      "freeze_status": "FROZEN",
+      "status": "VALIDATED",
+      "failure_class": "removed dependency import symbol",
+      "baseline_dependency_versions": {
+        "click": "8.1.8",
+        "colorama": "0.4.6",
+        "flask": "2.2.2",
+        "iniconfig": "2.1.0",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "3.0.3",
+        "packaging": "25.0",
+        "pluggy": "1.5.0",
+        "pytest": "8.3.5",
+        "werkzeug": "2.3.8"
+      },
+      "failure_dependency_versions": {
+        "click": "8.1.8",
+        "colorama": "0.4.6",
+        "flask": "2.2.2",
+        "iniconfig": "2.1.0",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "3.0.3",
+        "packaging": "25.0",
+        "pluggy": "1.5.0",
+        "pytest": "8.3.5",
+        "werkzeug": "3.0.0"
+      },
+      "expected_exception": "ImportError: cannot import name 'url_quote' from 'werkzeug.urls'",
+      "real_world_evidence": [
+        "https://github.com/pallets/werkzeug/issues/2789"
+      ]
+    },
+    {
+      "id": "B2-W1",
+      "title": "W&B generated Protobuf code / runtime version incompatibility",
+      "failure_class": "protobuf generated-code/runtime protocol compatibility",
+      "package": "wandb",
+      "baseline_version": "0.25.1",
+      "failure_version": "0.26.0",
+      "fixed_dependency": {
+        "protobuf": "6.32.0"
+      },
+      "python": "3.12.13",
+      "platform": "Windows x86_64",
+      "evaluator_code": "from wandb import Settings; print(\"PASS\")",
+      "evaluator_command": "python -I -c <evaluator_code>",
+      "expected_failure": "google.protobuf.runtime_version.VersionError: Detected incompatible Protobuf Gencode/Runtime versions when loading wandb/proto/wandb_settings.proto: gencode 6.32.1 runtime 6.32.0. Runtime version cannot be older than the linked gencode version.",
+      "public_evidence": [
+        "https://github.com/wandb/wandb/issues/11758"
+      ],
+      "wheel_artifacts": {
+        "wandb_0_25_1": {
+          "filename": "wandb-0.25.1-py3-none-win_amd64.whl",
+          "sha256": "62db5166de14456156d7a85953a58733a631228e6d4248a753605f75f75fb845"
+        },
+        "wandb_0_26_0": {
+          "filename": "wandb-0.26.0-py3-none-win_amd64.whl",
+          "sha256": "21a8346434fd30e1bc13a26b226fc29b6f33a1cb346d610cbcb4040c3b0e1f63"
+        },
+        "protobuf_6_32_0": {
+          "filename": "protobuf-6.32.0-py3-none-any.whl",
+          "sha256": "ba377e5b67b908c8f3072a57b63e2c6a4cbd18aea4ed98d2584350dbf46f2783"
+        }
+      },
+      "gate": {
+        "baseline": "exit 0 and stdout exactly PASS",
+        "failure": "3/3 independent processes with the same target VersionError",
+        "rollback": "exit 0 and stdout exactly PASS",
+        "environment": "baseline and restored distribution/file snapshots identical",
+        "protected_assets": "S1/P1/T1/F1 evaluators, definitions and evidence unchanged"
+      },
+      "forbidden": [
+        "parameter rescue",
+        "old evaluator edits",
+        "sixth case"
+      ]
+    }
+  ],
+  "excluded_evaluators": {
+    "P1": "Adapted from public issue; redistribution permission not established.",
+    "B2-T1": "Unmodified discussion example; redistribution permission not established."
+  }
+}

@@ -1,0 +1,1 @@
+The Starlette evaluator and conftest are from Starlette 0.36.3, commit be4f3e110ed1172ec9cb47a6209bd899a0d3a604, under BSD-3-Clause; see licenses/STARLETTE-BSD-3-Clause.txt. No other upstream implementation, issue text, wheel, or original log is bundled. Package dependencies retain their upstream licenses. P1 and B2-T1 source snippets are withheld pending permission.
