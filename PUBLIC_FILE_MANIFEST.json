@@ -1,6 +1,13 @@
 {
   "project": "P3",
-  "version": "v0.1.0-experimental",
+  "repository": "https://github.com/laolao-dev/agent-maintenance-benchmark",
+  "version": "v0.1.0",
+  "release_type": "FINAL ARCHIVE RELEASE",
+  "source_public_commit": "acd36f30cc99f104ce57dc55a8483efc3bc4efeb",
+  "excludes": [
+    "PUBLIC_FILE_MANIFEST.json",
+    "SHA256SUMS"
+  ],
   "files": [
     {
       "path": ".gitignore",
@@ -8,14 +15,29 @@
       "sha256": "003ab602f40762a9d3e02df9738220fc0a907e39b3f061301c1b2c4177d0e2de"
     },
     {
+      "path": "CHANGELOG.md",
+      "bytes": 702,
+      "sha256": "ba97397ba160e87259b90dad6ee5ae24245b319d89498b0255be155481409731"
+    },
+    {
       "path": "PUBLICATION_SCOPE.md",
-      "bytes": 242,
-      "sha256": "fdf81d471af31372fc417fc8e53da4a6cbd45a6e56219b9097309a4aa27b3011"
+      "bytes": 792,
+      "sha256": "a72b73a905d519e2caabd2637b38f2b1153fa25b4b95a2439f8a83ee0bcc981a"
     },
     {
       "path": "README.md",
-      "bytes": 3272,
-      "sha256": "967560d1ebd0d7223680b2f4473ebdc50cdcc100dc6be30512e7127393f63b2a"
+      "bytes": 3904,
+      "sha256": "4698993bbfe90f1faf33ae7f8870aaeacbcbe5513f83cfe6ab4b68fcf08ca728"
+    },
+    {
+      "path": "RELEASE_ASSETS.md",
+      "bytes": 1208,
+      "sha256": "3e966f4f9a7d0d4c84c71148060ed932bc9003549fd7cd0c375214bd2362db11"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1424,
+      "sha256": "5c7977c3acfe1d7f2ed56830e4d0db3783f7953fba2dd5f57718cd19e4c34004"
     },
     {
       "path": "RIGHTS.md",
@@ -29,8 +51,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 583,
-      "sha256": "51a25593072c27ad29fcba298ce311e6ab8acf08188748d551a435bdc42a726f"
+      "bytes": 1916,
+      "sha256": "da85123dd2ad2e0366721599e21fdf22e480178bc263c06b3d7f2df1bcec61cf"
     },
     {
       "path": "evaluate.py",
@@ -39,13 +61,13 @@
     },
     {
       "path": "evaluators/starlette/conftest.py",
-      "bytes": 592,
-      "sha256": "0ebcd86a2cba0a038765832428bbfd764d74d5357eeef8f79db9e6c09ccb43f1"
+      "bytes": 570,
+      "sha256": "888fd0339fe0b853d551f87e6098cdaaa9a432dbfc741b77f44b949e8854add7"
     },
     {
       "path": "evaluators/starlette/test_testclient.py",
-      "bytes": 12752,
-      "sha256": "3157782ba6a9f180010e1864c0a6b78bf033123ddb0c8825524ab6ac4b7d17f3"
+      "bytes": 12381,
+      "sha256": "bb9942b52b34f690b56913fe78ce76c99e507b28a75f05719202f4d0eb3fa8d3"
     },
     {
       "path": "evaluators/test_flask_werkzeug_import.py",
@@ -59,8 +81,8 @@
     },
     {
       "path": "licenses/STARLETTE-BSD-3-Clause.txt",
-      "bytes": 1545,
-      "sha256": "38184b047d9c147baaa1b78de5ccbddb838965582493f1d83f7846242c7d4682"
+      "bytes": 1518,
+      "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
     },
     {
       "path": "manifest.json",

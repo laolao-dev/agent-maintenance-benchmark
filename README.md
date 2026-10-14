@@ -1,4 +1,12 @@
-# Agent maintenance benchmark — experimental snapshot
+# Agent maintenance benchmark — final research archive
+
+## FINAL ARCHIVE RELEASE — v0.1.0
+
+This is the final archive of the currently completed public scope, dated 2026-10-14. It does not imply future maintenance, production maturity, commercial validation, or renewed development.
+
+Five frozen cases have public metadata; only three authorized evaluators are included. P1 and B2-T1 evaluators remain withheld pending redistribution permission. Formal Week 2 runs = 0. No automated repair or commercial-product validation is claimed.
+
+See CHANGELOG.md, RELEASE_NOTES.md, RELEASE_ASSETS.md, PUBLIC_FILE_MANIFEST.json and SHA256SUMS for release scope, validation and integrity records.
 
 This small collection preserves five real dependency failures and the boundaries of their original experiments. It is a benchmark publication, with **Formal Week 2 runs = 0**. It does not contain an automated repair agent or repair-effectiveness results.
 
